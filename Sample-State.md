@@ -24,14 +24,17 @@
         products: {
             1: {
                 id: 1,
+                name: product_1
                 make_id (brand): 2
             },
             2: {
                 id: 2,
+                name: product_2
                 make_id: 1
             }
             3: {
                 id: 3,
+                name: product_3
                 make_id: 2
             }
         }
