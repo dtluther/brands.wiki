@@ -2,11 +2,11 @@ Welcome to the brands wiki!
 
 ## Proposal
 [MVP List](https://github.com/dtluther/brands/wiki/MVP-List)
-</br>
+<br/>
 [Routes](https://github.com/dtluther/brands/wiki/Routes)
-</br>
+<br/>
 [Component Hierarchy](https://github.com/dtluther/brands/wiki/React-Component-Hierarchy)
-</br>
+<br/>
 [Sample State Shape](https://github.com/dtluther/brands/wiki/Sample-State)
-</br>
+<br/>
 [Schema](https://github.com/dtluther/brands/wiki/Schema)
