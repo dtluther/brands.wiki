@@ -20,3 +20,10 @@
 * `GET api/products/:id` - show a single product
 * `PATCH api/products/:id` - edit a product (checking whether only allowed to `current_user`)
 * `DELETE api/products/:id` - delete a product (checking ^^ as well)
+
+---------
+
+## Frontend Routes
+* `/`
+* `/brands` - brands index
+* `/products` - products index
