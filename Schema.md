@@ -1,5 +1,5 @@
 `users`
-==
+--
 
 | column name | data type | details |
 | --- | --- | --- |
@@ -9,11 +9,18 @@
 | session_token| string | not null, indexed, unique |
 
 
-`brands`
-==
+## `brands`
+
 
 | column name | data type | details           |
 |-------------|-----------|-------------------|
 | id          | integer   | not null, indexed |
 | name | string | not null |
+
+## `products`
+
+| column name | data type | details           |
+|-------------|-----------|-------------------|
+| id          | integer   | not null, indexed |
+| name        | string    | not null          |
 | make_id | integer | not null, indexed |
