@@ -24,3 +24,5 @@
 | id          | integer   | not null, indexed |
 | name        | string    | not null          |
 | make_id | integer | not null, indexed |
+| description | text | not null |
+| price | float | not null, $0 < price <= $100 |
